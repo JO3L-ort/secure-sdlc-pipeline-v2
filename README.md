@@ -11,6 +11,3 @@ yang sengaja rentan (OWASP Juice Shop).
 
 ## Target Aplikasi
 OWASP Juice Shop — berjalan lokal di Docker, terisolasi di 127.0.0.1:3000.
-
-## Status
-Minggu 1: Setup environment (WSL 2 + Docker Desktop + Juice Shop).
